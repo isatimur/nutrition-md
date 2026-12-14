@@ -145,4 +145,10 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   .gallery, .gallery-5 { grid-template-columns: minmax(0, 1fr); }
   .ask { font-size: 20px; }
   .ticks li { padding-left: 46px; }
+  /* Keep the label clear: park the props in the padding below the sheet. */
+  .props > .avocado, .props > .leaf-a { display: none; }
+  .lemon { width: 72px; height: 72px; border-width: 6px; left: 2%; top: auto; bottom: 0; }
+  .tomato { width: 84px; height: 80px; left: 34%; bottom: 0; }
+  .tomato::before { width: 44px; height: 28px; top: -11px; }
+  .leaf-b { width: 100px; height: 62px; right: 2%; bottom: 2%; }
 }
