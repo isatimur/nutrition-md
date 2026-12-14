@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وعاء الحمص</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..900&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e6e2;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * 11.5pt);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);overflow-wrap:anywhere}
+.card-head{flex:none}
+.card-body{flex:1 1 auto;min-height:0;overflow:hidden}
+.card-foot{flex:none}
+.panels{display:grid;gap:2em;align-items:start;justify-content:start;direction:ltr}
+.panels.two{grid-template-columns:22em 1fr}
+.nf-eu tbody th,.nf-eu thead th{white-space:nowrap}
+.nf-tabular .nf-size{justify-content:flex-start}
+.notes{margin-top:2em}
+.notes p+p{margin-top:.7em}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+
+/* The panels: the same in every theme. */
+.nf{background:#fff;color:#000;font-family:"Helvetica Neue",Helvetica,Arial,"Liberation Sans","Noto Sans","Noto Sans Arabic","Noto Sans JP",sans-serif;line-height:1.2;direction:ltr;text-align:left;font-variant-numeric:tabular-nums}
+.nf p,.nf ul{margin:0}
+.nf ul{list-style:none}
+.nf-us{border:.14em solid #000;padding:.4em .6em .5em;max-width:22em}
+.nf-title{font-size:2.3em;font-weight:900;letter-spacing:-.025em;line-height:1}
+.nf-servings{font-size:1em;margin-top:.2em}
+.nf-size{display:flex;justify-content:space-between;gap:.6em;font-size:1em;font-weight:800;padding-bottom:.25em}
+.nf-bar{background:#000}
+.nf-bar-xl{height:.6em}
+.nf-bar-m{height:.3em}
+.nf-per{font-size:.82em;font-weight:800;margin-top:.25em}
+.nf-cal{display:flex;justify-content:space-between;align-items:flex-end;font-weight:900;font-size:2em;line-height:1.05;padding-bottom:.1em}
+.nf-cal b:last-child{font-size:1.45em}
+.nf-dvhead{text-align:right;font-weight:800;font-size:.82em;padding:.2em 0 .1em;border-bottom:.05em solid #000}
+.nf-row{display:flex;justify-content:space-between;gap:.6em;border-top:.05em solid #000;padding:.14em 0;font-size:.95em}
+.nf-rows li:first-child{border-top:0}
+.nf-major{font-weight:800}
+.nf-amt{font-weight:400}
+.nf-d1{padding-inline-start:1.2em}
+.nf-d2{padding-inline-start:2.4em}
+.nf-micro .nf-row{font-weight:400}
+.nf-dv{font-weight:800}
+.nf-foot{font-size:.7em;line-height:1.3;margin-top:.35em}
+.nf-tabular{max-width:none}
+.nf-tab-head{display:grid;grid-template-columns:auto 1fr auto;gap:1.6em;align-items:end;padding-bottom:.35em}
+.nf-tab-head .nf-cal{display:block;font-size:1.5em;text-align:right}
+.nf-tab-head .nf-cal b:last-child{font-size:1.4em}
+.nf-tab-head .nf-per{display:block;font-size:.55em}
+.nf-cols{display:grid;grid-template-columns:1fr 1fr;column-gap:2em}
+.nf-cols4{display:grid;grid-template-columns:repeat(4,1fr);column-gap:1.2em}
+.nf-cols4 .nf-row{border-top:0}
+.nf-linear{max-width:none;padding:.5em .7em;font-size:.95em;line-height:1.35}
+.nf-linear p+p{margin-top:.35em}
+.nf-eu{border:.14em solid #000;padding:.5em .6em .55em}
+.nf-eu .nf-title{font-size:1.7em;margin-bottom:.35em}
+.nf-eu table{width:100%;border-collapse:collapse;font-size:.95em}
+.nf-eu th,.nf-eu td{border:.06em solid #000;padding:.28em .45em;vertical-align:top}
+.nf-eu thead th{font-weight:800;text-align:left;background:#fff}
+.nf-eu thead th+th{text-align:right}
+.nf-eu tbody th{text-align:left;font-weight:800}
+.nf-eu .eu-d1 th{font-weight:400;padding-inline-start:1.6em}
+.nf-eu td{text-align:right;white-space:nowrap}
+.notes .ing,.notes .allergen{line-height:1.45}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .card{box-shadow:none}
+}
+
+.theme-fresh{background:#fbfaf6;color:#14170f;font-family:"Newsreader","Iowan Old Style",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;
+  padding:calc(var(--k)*15mm) calc(var(--k)*15mm) calc(var(--k)*10mm)}
+.theme-fresh .card-head{margin-bottom:calc(var(--k)*9mm)}
+.theme-fresh .card-kicker{font-family:"Fraunces",Georgia,serif;font-size:.78em;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#4f7a12;margin-bottom:.9em}
+.theme-fresh .card-title{position:relative;display:inline-block;font-family:"Fraunces",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;font-weight:800;font-size:3.1em;line-height:1.02;letter-spacing:-.015em;padding-bottom:.22em}
+.theme-fresh .card-title::after{content:"";position:absolute;left:0;bottom:0;width:62%;height:.17em;background:#7fdc1b;border-radius:.1em;transform:rotate(-1.2deg);transform-origin:left}
+.theme-fresh .card-desc{font-size:1.3em;font-style:italic;line-height:1.35;margin-top:.7em;max-width:34em;color:#3b4130}
+.theme-fresh .nf{box-shadow:0 .1em .35em rgba(20,23,15,.08)}
+.theme-fresh .nf-us,.theme-fresh .nf-eu{box-shadow:0 .08em .5em rgba(20,23,15,.1),0 1.2em 2.4em -1.2em rgba(20,23,15,.22)}
+.theme-fresh .notes{font-size:1.08em;border-top:.12em solid #14170f;padding-top:1em}
+.theme-fresh .notes b{font-family:"Fraunces",Georgia,serif;font-weight:700}
+.theme-fresh .card-foot{margin-top:calc(var(--k)*5mm);font-size:.82em;font-style:italic;color:#52573f;display:flex;align-items:center;gap:.7em}
+.theme-fresh .card-foot::before{content:"";flex:none;width:.7em;height:.7em;border-radius:50%;background:#7fdc1b}
+
+</style>
+</head>
+<body>
+<article class="card theme-fresh" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="card-head"><p class="card-kicker"><bdi>Nutrition label · 2 servings · 469 g</bdi></p><h1 class="card-title" dir="auto">وعاء الحمص</h1><p class="card-desc" dir="auto">حمص كريمي مع الطحينة والليمون وزيت الزيتون.</p></header>
+<div class="card-body">
+<div class="panels two"><section class="nf nf-us nf-standard" aria-label="Nutrition Facts, US format">
+<h2 class="nf-title">Nutrition Facts</h2>
+<p class="nf-servings">2 servings per container</p>
+<p class="nf-size"><b>Serving size</b> <b><bdi>وعاء واحد</bdi> (234 g)</b></p>
+<div class="nf-bar nf-bar-xl"></div>
+<p class="nf-per">Amount per serving</p>
+<p class="nf-cal"><b>Calories</b> <b>430</b></p>
+<div class="nf-bar nf-bar-m"></div>
+<p class="nf-dvhead">% Daily Value*</p>
+<ul class="nf-rows"><li class="nf-row nf-d0 nf-major"><span>Total Fat <span class="nf-amt">24g</span></span><b class="nf-dv">31%</b></li><li class="nf-row nf-d1"><span>Saturated Fat <span class="nf-amt">3.5g</span></span><b class="nf-dv">16%</b></li><li class="nf-row nf-d1"><span><i>Trans Fat <span class="nf-amt">0g</span></i></span></li><li class="nf-row nf-d0 nf-major"><span>Cholesterol <span class="nf-amt">0 mg</span></span><b class="nf-dv">0%</b></li><li class="nf-row nf-d0 nf-major"><span>Sodium <span class="nf-amt">610 mg</span></span><b class="nf-dv">27%</b></li><li class="nf-row nf-d0 nf-major"><span>Total Carbohydrate <span class="nf-amt">43g</span></span><b class="nf-dv">15%</b></li><li class="nf-row nf-d1"><span>Dietary Fiber <span class="nf-amt">12g</span></span><b class="nf-dv">42%</b></li><li class="nf-row nf-d1"><span>Total Sugars <span class="nf-amt">8g</span></span></li><li class="nf-row nf-d2"><span>Includes 0g Added Sugars</span><b class="nf-dv">0%</b></li><li class="nf-row nf-d0 nf-major"><span>Protein <span class="nf-amt">15g</span></span></li></ul>
+<div class="nf-bar nf-bar-xl"></div>
+<ul class="nf-rows nf-micro"><li class="nf-row"><span>Vitamin D <span class="nf-amt">0 mcg</span></span><b class="nf-dv">0%</b></li><li class="nf-row"><span>Calcium <span class="nf-amt">160 mg</span></span><b class="nf-dv">12%</b></li><li class="nf-row"><span>Iron <span class="nf-amt">5.7 mg</span></span><b class="nf-dv">32%</b></li><li class="nf-row"><span>Potassium <span class="nf-amt">560 mg</span></span><b class="nf-dv">12%</b></li></ul>
+<div class="nf-bar nf-bar-m"></div>
+<p class="nf-foot">* The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.</p>
+</section>
+<section class="nf nf-eu" aria-label="Nutrition information, EU format">
+<h2 class="nf-title">Nutrition information</h2>
+<table><thead><tr><th scope="col">Typical values</th><th scope="col">Per 100 g</th><th scope="col">Per portion<br>(234 g)</th></tr></thead><tbody><tr class="eu-d0"><th scope="row">Energy</th><td>766 kJ<br>183 kcal</td><td>1792 kJ<br>428 kcal</td></tr><tr class="eu-d0"><th scope="row">Fat</th><td>10 g</td><td>24 g</td></tr><tr class="eu-d1"><th scope="row">of which saturates</th><td>1.4 g</td><td>3.3 g</td></tr><tr class="eu-d0"><th scope="row">Carbohydrate</th><td>18 g</td><td>43 g</td></tr><tr class="eu-d1"><th scope="row">of which sugars</th><td>3.2 g</td><td>7.5 g</td></tr><tr class="eu-d0"><th scope="row">Fibre</th><td>5.0 g</td><td>12 g</td></tr><tr class="eu-d0"><th scope="row">Protein</th><td>6.5 g</td><td>15 g</td></tr><tr class="eu-d0"><th scope="row">Salt</th><td>0.66 g</td><td>1.5 g</td></tr></tbody></table>
+<p class="nf-foot">Portion: <bdi>وعاء واحد</bdi> (234 g). 2 portions in the recipe.</p>
+</section></div>
+<div class="notes"><p class="ing"><b><bdi>Ingredients:</bdi></b> <bdi>حمص مطبوخ</bdi>, <bdi>خيار</bdi>, <b><bdi>طحينة</bdi></b>, <bdi>عصير ليمون</bdi>, <bdi>زيت زيتون</bdi>, <bdi>ثوم</bdi>, <bdi>ملح</bdi>.</p><p class="allergen"><b><bdi>Contains:</bdi> <bdi>سمسم</bdi>.</b></p></div>
+</div>
+<footer class="card-foot"><bdi>Computed from the values you supplied. Check local rules before commercial use.</bdi></footer>
+</article>
+<script>(function(){function over(b){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}function fit(){var bad=0;document.querySelectorAll('.card').forEach(function(c){var b=c.querySelector('.card-body');var s=1.3;c.style.setProperty('--scale',String(s));while(b&&over(b)&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

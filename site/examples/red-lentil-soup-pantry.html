@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Lentil Soup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e6e2;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * 11.5pt);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);overflow-wrap:anywhere}
+.card-head{flex:none}
+.card-body{flex:1 1 auto;min-height:0;overflow:hidden}
+.card-foot{flex:none}
+.panels{display:grid;gap:2em;align-items:start;justify-content:start;direction:ltr}
+.panels.two{grid-template-columns:22em 1fr}
+.nf-eu tbody th,.nf-eu thead th{white-space:nowrap}
+.nf-tabular .nf-size{justify-content:flex-start}
+.notes{margin-top:2em}
+.notes p+p{margin-top:.7em}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+
+/* The panels: the same in every theme. */
+.nf{background:#fff;color:#000;font-family:"Helvetica Neue",Helvetica,Arial,"Liberation Sans","Noto Sans","Noto Sans Arabic","Noto Sans JP",sans-serif;line-height:1.2;direction:ltr;text-align:left;font-variant-numeric:tabular-nums}
+.nf p,.nf ul{margin:0}
+.nf ul{list-style:none}
+.nf-us{border:.14em solid #000;padding:.4em .6em .5em;max-width:22em}
+.nf-title{font-size:2.3em;font-weight:900;letter-spacing:-.025em;line-height:1}
+.nf-servings{font-size:1em;margin-top:.2em}
+.nf-size{display:flex;justify-content:space-between;gap:.6em;font-size:1em;font-weight:800;padding-bottom:.25em}
+.nf-bar{background:#000}
+.nf-bar-xl{height:.6em}
+.nf-bar-m{height:.3em}
+.nf-per{font-size:.82em;font-weight:800;margin-top:.25em}
+.nf-cal{display:flex;justify-content:space-between;align-items:flex-end;font-weight:900;font-size:2em;line-height:1.05;padding-bottom:.1em}
+.nf-cal b:last-child{font-size:1.45em}
+.nf-dvhead{text-align:right;font-weight:800;font-size:.82em;padding:.2em 0 .1em;border-bottom:.05em solid #000}
+.nf-row{display:flex;justify-content:space-between;gap:.6em;border-top:.05em solid #000;padding:.14em 0;font-size:.95em}
+.nf-rows li:first-child{border-top:0}
+.nf-major{font-weight:800}
+.nf-amt{font-weight:400}
+.nf-d1{padding-inline-start:1.2em}
+.nf-d2{padding-inline-start:2.4em}
+.nf-micro .nf-row{font-weight:400}
+.nf-dv{font-weight:800}
+.nf-foot{font-size:.7em;line-height:1.3;margin-top:.35em}
+.nf-tabular{max-width:none}
+.nf-tab-head{display:grid;grid-template-columns:auto 1fr auto;gap:1.6em;align-items:end;padding-bottom:.35em}
+.nf-tab-head .nf-cal{display:block;font-size:1.5em;text-align:right}
+.nf-tab-head .nf-cal b:last-child{font-size:1.4em}
+.nf-tab-head .nf-per{display:block;font-size:.55em}
+.nf-cols{display:grid;grid-template-columns:1fr 1fr;column-gap:2em}
+.nf-cols4{display:grid;grid-template-columns:repeat(4,1fr);column-gap:1.2em}
+.nf-cols4 .nf-row{border-top:0}
+.nf-linear{max-width:none;padding:.5em .7em;font-size:.95em;line-height:1.35}
+.nf-linear p+p{margin-top:.35em}
+.nf-eu{border:.14em solid #000;padding:.5em .6em .55em}
+.nf-eu .nf-title{font-size:1.7em;margin-bottom:.35em}
+.nf-eu table{width:100%;border-collapse:collapse;font-size:.95em}
+.nf-eu th,.nf-eu td{border:.06em solid #000;padding:.28em .45em;vertical-align:top}
+.nf-eu thead th{font-weight:800;text-align:left;background:#fff}
+.nf-eu thead th+th{text-align:right}
+.nf-eu tbody th{text-align:left;font-weight:800}
+.nf-eu .eu-d1 th{font-weight:400;padding-inline-start:1.6em}
+.nf-eu td{text-align:right;white-space:nowrap}
+.notes .ing,.notes .allergen{line-height:1.45}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .card{box-shadow:none}
+}
+
+.theme-pantry{color:#1b2a44;font-family:"DM Sans","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;
+  background-color:#fff;
+  background-image:linear-gradient(90deg,rgba(47,95,168,.3) 50%,transparent 50%),linear-gradient(rgba(47,95,168,.3) 50%,transparent 50%);
+  background-size:calc(var(--k)*8mm) calc(var(--k)*8mm);
+  padding:calc(var(--k)*9mm)}
+.theme-pantry .card-head{background:#fff;padding:calc(var(--k)*9mm) calc(var(--k)*10mm) calc(var(--k)*3mm);border-radius:calc(var(--k)*3mm) calc(var(--k)*3mm) 0 0}
+.theme-pantry .card-kicker{display:inline-block;background:#2f5fa8;color:#fff;font-weight:700;font-size:.74em;letter-spacing:.12em;text-transform:uppercase;padding:.4em .8em .35em;border-radius:2em;margin-bottom:1em}
+.theme-pantry .card-title{font-family:"Gloock",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;font-weight:400;font-size:3em;line-height:1.04;color:#d3382a}
+.theme-pantry .card-desc{font-size:1.1em;line-height:1.45;margin-top:.7em;color:#42527a}
+.theme-pantry .card-body{background:#fff;padding:calc(var(--k)*5mm) calc(var(--k)*10mm) calc(var(--k)*4mm)}
+.theme-pantry .nf-us,.theme-pantry .nf-eu{box-shadow:0 .1em .4em rgba(27,42,68,.18)}
+.theme-pantry .notes{margin-top:1.6em;font-size:1em;line-height:1.5;padding-top:.9em;border-top:.14em dotted #2f5fa8}
+.theme-pantry .notes b{font-weight:700}
+.theme-pantry .card-foot{background:#fff;font-size:.72em;color:#42527a;padding:calc(var(--k)*2.5mm) calc(var(--k)*10mm) calc(var(--k)*5mm);border-radius:0 0 calc(var(--k)*3mm) calc(var(--k)*3mm)}
+
+</style>
+</head>
+<body>
+<article class="card theme-pantry" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="card-head"><p class="card-kicker"><bdi>Nutrition label · 4 servings · 1094 g</bdi></p><h1 class="card-title" dir="auto">Red Lentil Soup</h1><p class="card-desc" dir="auto">Warm cumin, sweet carrot and soft lentils. A Sunday pot for four.</p></header>
+<div class="card-body">
+<div class="panels"><section class="nf nf-us nf-tabular" aria-label="Nutrition Facts, US tabular format">
+<div class="nf-tab-head">
+<h2 class="nf-title">Nutrition Facts</h2>
+<div><p class="nf-servings">4 servings per container</p><p class="nf-size"><b>Serving size</b> <b><bdi>1 bowl</bdi> (270 g)</b></p></div>
+<p class="nf-cal"><span class="nf-per">Amount per serving</span><b>Calories</b> <b>260</b></p>
+</div>
+<div class="nf-bar nf-bar-xl"></div>
+<p class="nf-dvhead">% Daily Value*</p>
+<div class="nf-cols"><ul class="nf-rows"><li class="nf-row nf-d0 nf-major"><span>Total Fat <span class="nf-amt">6g</span></span><b class="nf-dv">8%</b></li><li class="nf-row nf-d1"><span>Saturated Fat <span class="nf-amt">1g</span></span><b class="nf-dv">4%</b></li><li class="nf-row nf-d1"><span><i>Trans Fat <span class="nf-amt">0g</span></i></span></li><li class="nf-row nf-d0 nf-major"><span>Cholesterol <span class="nf-amt">0 mg</span></span><b class="nf-dv">0%</b></li><li class="nf-row nf-d0 nf-major"><span>Sodium <span class="nf-amt">470 mg</span></span><b class="nf-dv">20%</b></li></ul><ul class="nf-rows"><li class="nf-row nf-d0 nf-major"><span>Total Carbohydrate <span class="nf-amt">39g</span></span><b class="nf-dv">14%</b></li><li class="nf-row nf-d1"><span>Dietary Fiber <span class="nf-amt">7g</span></span><b class="nf-dv">25%</b></li><li class="nf-row nf-d1"><span>Total Sugars <span class="nf-amt">4g</span></span></li><li class="nf-row nf-d2"><span>Includes 0g Added Sugars</span><b class="nf-dv">0%</b></li><li class="nf-row nf-d0 nf-major"><span>Protein <span class="nf-amt">13g</span></span></li></ul></div>
+<div class="nf-bar nf-bar-m"></div>
+<ul class="nf-rows nf-micro nf-cols4"><li class="nf-row"><span>Vitamin D <span class="nf-amt">0 mcg</span></span><b class="nf-dv">0%</b></li><li class="nf-row"><span>Calcium <span class="nf-amt">50 mg</span></span><b class="nf-dv">4%</b></li><li class="nf-row"><span>Iron <span class="nf-amt">4.2 mg</span></span><b class="nf-dv">23%</b></li><li class="nf-row"><span>Potassium <span class="nf-amt">550 mg</span></span><b class="nf-dv">12%</b></li></ul>
+<div class="nf-bar nf-bar-m"></div>
+<p class="nf-foot">* The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.</p>
+</section>
+<section class="nf nf-eu" aria-label="Nutrition information, EU format">
+<h2 class="nf-title">Nutrition information</h2>
+<table><thead><tr><th scope="col">Typical values</th><th scope="col">Per 100 g</th><th scope="col">Per portion<br>(270 g)</th></tr></thead><tbody><tr class="eu-d0"><th scope="row">Energy</th><td>398 kJ<br>95 kcal</td><td>1075 kJ<br>257 kcal</td></tr><tr class="eu-d0"><th scope="row">Fat</th><td>2.2 g</td><td>5.9 g</td></tr><tr class="eu-d1"><th scope="row">of which saturates</th><td><0.5 g</td><td>0.8 g</td></tr><tr class="eu-d0"><th scope="row">Carbohydrate</th><td>14 g</td><td>39 g</td></tr><tr class="eu-d1"><th scope="row">of which sugars</th><td>1.6 g</td><td>4.4 g</td></tr><tr class="eu-d0"><th scope="row">Fibre</th><td>2.6 g</td><td>6.9 g</td></tr><tr class="eu-d0"><th scope="row">Protein</th><td>4.8 g</td><td>13 g</td></tr><tr class="eu-d0"><th scope="row">Salt</th><td>0.44 g</td><td>1.2 g</td></tr></tbody></table>
+<p class="nf-foot">Portion: <bdi>1 bowl</bdi> (270 g). 4 portions in the recipe.</p>
+</section></div>
+<div class="notes"><p class="ing"><b><bdi>Ingredients:</bdi></b> <bdi>Vegetable stock</bdi>, <bdi>Red lentils, dry</bdi>, <bdi>Onion</bdi>, <bdi>Carrot</bdi>, <bdi>Olive oil</bdi>, <bdi>Ground cumin</bdi>.</p></div>
+</div>
+<footer class="card-foot"><bdi>Computed from the values you supplied. Check local rules before commercial use.</bdi></footer>
+</article>
+<script>(function(){function over(b){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}function fit(){var bad=0;document.querySelectorAll('.card').forEach(function(c){var b=c.querySelector('.card-body');var s=1.3;c.style.setProperty('--scale',String(s));while(b&&over(b)&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

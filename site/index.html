@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutrition · Give your agent a recipe and its ingredients, get a nutrition facts label.</title>
+<meta name="description" content="Give your agent a recipe and its ingredients, get a nutrition facts label. US and EU panels, computed from the values you supply. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/nutrition-md/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nutrition">
+<meta property="og:description" content="Give your agent a recipe and its ingredients, get a nutrition facts label.">
+<meta property="og:url" content="https://isatimur.github.io/nutrition-md/">
+<meta property="og:image" content="https://isatimur.github.io/nutrition-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Nutrition: a printed nutrition facts label next to the words nutrition-md">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="nutrition-md home">nutrition<span>-md</span></a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#top">Overview</a></li>
+        <li><a href="#install">CLI</a></li>
+        <li><a href="#how">Agent skill</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-small" href="#install">Get started <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1><span class="mark">nutrition</span></h1>
+        <ul class="ticks">
+          <li>Open-source agent skill</li>
+          <li>Zero-dependency CLI</li>
+          <li>US and EU label panels</li>
+        </ul>
+        <p class="pitch">Give your agent a recipe and its ingredients, get a nutrition facts label.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Get started <span aria-hidden="true">→</span></a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/nutrition-md">Read the source</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="props" aria-hidden="true">
+          <span class="leaf leaf-a"></span><span class="leaf leaf-b"></span>
+          <span class="lemon"></span>
+          <span class="tomato"></span>
+          <span class="avocado"><i></i></span>
+          <span class="basil"></span>
+        </div>
+        <a class="sheet" href="examples/avocado-tomato-salad-fresh.html"><img src="shots/fresh.jpg" width="1191" height="1685" alt="A printed sheet titled Avocado Tomato Salad with a US Nutrition Facts panel and an EU nutrition table"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">Your numbers in. A regulated label out.</h2>
+      <ul class="facts">
+        <li><b>Only your values.</b> The engine sums what you supply. It never looks up or invents a nutrient.</li>
+        <li><b>Three US styles, one EU table.</b> Standard, tabular and linear, plus per 100 g and per portion.</li>
+        <li><b>Rounding that is tested.</b> Each format rounds by its own rules. The %DV table is cited.</li>
+        <li><b>Allergens in bold.</b> The ingredient list runs heaviest first. Allergens print in bold.</li>
+        <li><b>Any script.</b> Text is escaped. Arabic runs right to left. Japanese and Cyrillic render.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="how-title">Ask your agent</h2>
+        <blockquote class="ask">“Make a nutrition label for my avocado tomato salad. Two bowls. Here are the numbers per 100 g for each ingredient.”</blockquote>
+        <pre class="json" aria-label="A recipe file, shortened"><code>{
+  "name": "Avocado Tomato Salad",
+  "servings": 2,
+  "servingSize": { "label": "1 bowl", "grams": 236 },
+  "ingredients": [
+    { "name": "Avocado", "grams": 150,
+      "per100g": { "kcal": 160, "fat": 14.7, … } },
+    …
+  ]
+}</code></pre>
+      </div>
+      <ol class="steps">
+        <li><b>Collect.</b> The agent asks for each ingredient's weight and its values per 100 g. It never guesses a value.</li>
+        <li><b>Check.</b> It validates the file and fixes every problem. Doubtful values come back to you as warnings.</li>
+        <li><b>Compute and render.</b> Sums, per serving, %DV and rounding. One print-ready HTML sheet, one page.</li>
+        <li><b>Print.</b> Open the file, pick a theme, print or save as PDF.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="formats" class="band" aria-labelledby="formats-title">
+    <div class="wrap">
+      <h2 id="formats-title">Pick the panel style</h2>
+      <p class="section-lede">The panel keeps its regulated look in every theme. Only the sheet around it changes.</p>
+      <div class="gallery">
+        <figure>
+          <a href="examples/avocado-tomato-salad-fresh.html"><img src="shots/ex-avocado-tomato-salad.jpg" width="1191" height="1685" loading="lazy" alt="US standard panel beside an EU table on the fresh theme"></a>
+          <figcaption><b>Standard + EU</b> The vertical US panel next to the EU table.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/red-lentil-soup-farmstand.html"><img src="shots/ex-red-lentil-soup.jpg" width="1191" height="1685" loading="lazy" alt="US tabular panel above an EU table on kraft paper"></a>
+          <figcaption><b>Tabular</b> The wide US panel for packs with room across.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/oat-raisin-cookies-pantry.html"><img src="shots/ex-oat-raisin-cookies.jpg" width="1224" height="1584" loading="lazy" alt="US linear panel as one paragraph above an EU table, on US Letter"></a>
+          <figcaption><b>Linear</b> One run-in paragraph for small packs.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five sheets</h2>
+      <p class="section-lede">Every image here is real output from the engine. Open one to see the page itself.</p>
+      <div class="gallery gallery-5">
+        <figure>
+          <a href="examples/avocado-tomato-salad-fresh.html"><img src="shots/fresh.jpg" width="1191" height="1685" loading="lazy" alt="Fresh theme: serif title with a lime stroke on white paper"></a>
+          <figcaption><b>fresh</b> Serif title, lime stroke, white paper.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/avocado-tomato-salad-farmstand.html"><img src="shots/farmstand.jpg" width="1191" height="1685" loading="lazy" alt="Farmstand theme: slab-serif title and a red stamp on kraft paper"></a>
+          <figcaption><b>farmstand</b> Kraft paper and a red rubber stamp.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/avocado-tomato-salad-lab.html"><img src="shots/lab.jpg" width="1191" height="1685" loading="lazy" alt="Lab theme: monospace headings on graph paper with teal rules"></a>
+          <figcaption><b>lab</b> Graph paper and monospace headings.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/avocado-tomato-salad-bistro.html"><img src="shots/bistro.jpg" width="1191" height="1685" loading="lazy" alt="Bistro theme: italic serif title on deep green with a gold double rule"></a>
+          <figcaption><b>bistro</b> Deep green and a gold double rule.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/avocado-tomato-salad-pantry.html"><img src="shots/pantry.jpg" width="1191" height="1685" loading="lazy" alt="Pantry theme: tomato-red title on a white card with a blue gingham border"></a>
+          <figcaption><b>pantry</b> Blue gingham around a white card.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="rules-title">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="rules-title">What it computes, and what it does not</h2>
+        <p class="section-lede">The footer of every label says: Computed from the values you supplied. Check local rules before commercial use.</p>
+      </div>
+      <ul class="rules">
+        <li><b>US.</b> Rounding follows FDA 21 CFR 101.9(c). %DV uses the FDA Daily Values table and the unrounded amount.</li>
+        <li><b>EU.</b> Energy in whole numbers, macronutrients to 0.1 g below 10 g, salt as sodium × 2.5.</li>
+        <li><b>A missing value stays missing.</b> If one ingredient leaves a nutrient out, its total shows a dash, not a zero.</li>
+        <li><b>No lookup.</b> There is no food database inside. Your agent asks you for the values.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/nutrition-md
+/plugin install nutrition-md@nutrition-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/nutrition-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/nutrition-md render recipe.json --out label.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Six invented recipes in six languages and scripts. Each opens as the printable page.</p>
+      <ul class="ex-list">
+        <li><a href="examples/avocado-tomato-salad-fresh.html"><b>Avocado Tomato Salad</b> English · standard + EU</a></li>
+        <li><a href="examples/red-lentil-soup-farmstand.html"><b>Red Lentil Soup</b> English · tabular</a></li>
+        <li><a href="examples/oat-raisin-cookies-pantry.html"><b>Oat and Raisin Cookies</b> English · linear, US Letter, allergens</a></li>
+        <li><a href="examples/hummus-bowl-ar-bistro.html"><b>وعاء الحمص</b> Arabic · right to left</a></li>
+        <li><a href="examples/chicken-rice-bowl-ja-pantry.html"><b>鶏そぼろ丼</b> Japanese · four allergens</a></li>
+        <li><a href="examples/borscht-ru-lab.html"><b>Борщ с говядиной</b> Russian · EU table only</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">nutrition<span>-md</span></p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/nutrition-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

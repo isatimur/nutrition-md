@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nutrition social preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #fff; color: #0c0e08; font-family: "Plus Jakarta Sans", "Helvetica Neue", Arial, system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 80px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+  .name { font-weight: 800; font-size: 150px; line-height: .95; letter-spacing: -.055em; padding-bottom: 14px; background: linear-gradient(#86e11d, #86e11d) left bottom / 72% 14px no-repeat; align-self: flex-start; }
+  p { font-size: 33px; line-height: 1.3; font-weight: 500; max-width: 560px; letter-spacing: -.01em; }
+  .tags { font-weight: 800; font-size: 22px; display: flex; gap: 14px; }
+  .tags span { background: #86e11d; padding: 10px 20px; border-radius: 999px; }
+  .sheet { position: absolute; right: 70px; top: 56px; width: 440px; transform: rotate(4deg); box-shadow: 0 2px 4px rgba(20,30,0,.1), 0 30px 60px -16px rgba(20,30,0,.45); }
+  .sheet img { width: 100%; aspect-ratio: 1191 / 1480; object-fit: cover; object-position: top; display: block; }
+  .tomato { position: absolute; right: 440px; bottom: 36px; width: 120px; height: 112px; border-radius: 50% 50% 48% 48% / 56% 56% 44% 44%; background: radial-gradient(circle at 34% 28%, #ff8a6e 0 7%, transparent 18%), radial-gradient(circle at 50% 60%, #ea2b1c, #b8140c 85%); box-shadow: 0 16px 26px -10px rgba(120,10,0,.55); }
+  .lemon { position: absolute; right: 20px; bottom: 30px; width: 130px; height: 130px; border-radius: 50%; background: radial-gradient(circle at 50% 50%, #fff7c2 0 14%, transparent 15%), repeating-conic-gradient(from 8deg, #fff3a0 0 24deg, #fffbe0 24deg 30deg); border: 10px solid #f4cf1b; box-shadow: 0 16px 28px -10px rgba(120,90,0,.5); }
+  .rule { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #86e11d; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">nutrition</div>
+    <p>Give your agent a recipe and its ingredients, get a nutrition facts label.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span></div>
+  </div>
+  <div class="sheet"><img src="../../site/shots/fresh.jpg" alt=""></div>
+  <div class="tomato"></div>
+  <div class="lemon"></div>
+  <div class="rule"></div>
+</body>
+</html>

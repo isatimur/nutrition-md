@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/nutrition-md/main/schema/nutrition-md.schema.json",
+  "name": "Red Lentil Soup",
+  "description": "Warm cumin, sweet carrot and soft lentils. A Sunday pot for four.",
+  "servings": 4,
+  "servingSize": { "label": "1 bowl", "grams": 270 },
+  "ingredients": [
+    { "name": "Vegetable stock", "grams": 600, "per100g": { "kcal": 4, "fat": 0.1, "saturates": 0, "trans": 0, "cholesterol": 0, "sodium": 300, "carbs": 0.6, "fiber": 0, "sugars": 0.3, "addedSugars": 0, "protein": 0.1, "vitaminD": 0, "calcium": 4, "iron": 0.1, "potassium": 30 } },
+    { "name": "Red lentils, dry", "grams": 200, "per100g": { "kcal": 358, "fat": 1.1, "saturates": 0.2, "trans": 0, "cholesterol": 0, "sodium": 6, "carbs": 63, "fiber": 10.8, "sugars": 2, "addedSugars": 0, "protein": 24, "vitaminD": 0, "calcium": 35, "iron": 6.5, "potassium": 677 } },
+    { "name": "Onion", "grams": 150, "per100g": { "kcal": 40, "fat": 0.1, "saturates": 0, "trans": 0, "cholesterol": 0, "sodium": 4, "carbs": 9.3, "fiber": 1.7, "sugars": 4.2, "addedSugars": 0, "protein": 1.1, "vitaminD": 0, "calcium": 23, "iron": 0.2, "potassium": 146 } },
+    { "name": "Carrot", "grams": 120, "per100g": { "kcal": 41, "fat": 0.2, "saturates": 0, "trans": 0, "cholesterol": 0, "sodium": 69, "carbs": 9.6, "fiber": 2.8, "sugars": 4.7, "addedSugars": 0, "protein": 0.9, "vitaminD": 0, "calcium": 33, "iron": 0.3, "potassium": 320 } },
+    { "name": "Olive oil", "grams": 20, "per100g": { "kcal": 884, "fat": 100, "saturates": 14, "trans": 0, "cholesterol": 0, "sodium": 2, "carbs": 0, "fiber": 0, "sugars": 0, "addedSugars": 0, "protein": 0, "vitaminD": 0, "calcium": 1, "iron": 0.6, "potassium": 1 } },
+    { "name": "Ground cumin", "grams": 4, "per100g": { "kcal": 375, "fat": 22.3, "saturates": 1.5, "trans": 0, "cholesterol": 0, "sodium": 168, "carbs": 44, "fiber": 10.5, "sugars": 2.3, "addedSugars": 0, "protein": 17.8, "vitaminD": 0, "calcium": 931, "iron": 66.4, "potassium": 1788 } }
+  ],
+  "usStyle": "tabular",
+  "theme": "farmstand",
+  "paper": "a4"
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Nutrition",
+      "description": "Give your agent a recipe and its ingredients, get a nutrition facts label.",
+      "skills": ["nutrition-md"]
+    }
+  ]
+}

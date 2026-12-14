@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/nutrition-md/main/schema/nutrition-md.schema.json",
+  "name": "وعاء الحمص",
+  "description": "حمص كريمي مع الطحينة والليمون وزيت الزيتون.",
+  "servings": 2,
+  "servingSize": { "label": "وعاء واحد", "grams": 234 },
+  "ingredients": [
+    { "name": "حمص مطبوخ", "grams": 250, "per100g": { "kcal": 164, "fat": 2.6, "saturates": 0.3, "trans": 0, "cholesterol": 0, "sodium": 7, "carbs": 27.4, "fiber": 7.6, "sugars": 4.8, "addedSugars": 0, "protein": 8.9, "vitaminD": 0, "calcium": 49, "iron": 2.9, "potassium": 291 } },
+    { "name": "خيار", "grams": 120, "per100g": { "kcal": 15, "fat": 0.1, "saturates": 0, "trans": 0, "cholesterol": 0, "sodium": 2, "carbs": 3.6, "fiber": 0.5, "sugars": 1.7, "addedSugars": 0, "protein": 0.7, "vitaminD": 0, "calcium": 16, "iron": 0.3, "potassium": 147 } },
+    { "name": "طحينة", "grams": 40, "allergens": ["سمسم"], "per100g": { "kcal": 595, "fat": 53.8, "saturates": 7.5, "trans": 0, "cholesterol": 0, "sodium": 115, "carbs": 21.2, "fiber": 9.3, "sugars": 0.5, "addedSugars": 0, "protein": 17, "vitaminD": 0, "calcium": 426, "iron": 8.9, "potassium": 414 } },
+    { "name": "عصير ليمون", "grams": 30, "per100g": { "kcal": 22, "fat": 0.2, "saturates": 0, "trans": 0, "cholesterol": 0, "sodium": 1, "carbs": 6.9, "fiber": 0.3, "sugars": 2.5, "addedSugars": 0, "protein": 0.4, "vitaminD": 0, "calcium": 6, "iron": 0.1, "potassium": 103 } },
+    { "name": "زيت زيتون", "grams": 20, "per100g": { "kcal": 884, "fat": 100, "saturates": 14, "trans": 0, "cholesterol": 0, "sodium": 2, "carbs": 0, "fiber": 0, "sugars": 0, "addedSugars": 0, "protein": 0, "vitaminD": 0, "calcium": 1, "iron": 0.6, "potassium": 1 } },
+    { "name": "ثوم", "grams": 6, "per100g": { "kcal": 149, "fat": 0.5, "saturates": 0.1, "trans": 0, "cholesterol": 0, "sodium": 17, "carbs": 33, "fiber": 2.1, "sugars": 1, "addedSugars": 0, "protein": 6.4, "vitaminD": 0, "calcium": 181, "iron": 1.7, "potassium": 401 } },
+    { "name": "ملح", "grams": 3, "per100g": { "kcal": 0, "fat": 0, "saturates": 0, "trans": 0, "cholesterol": 0, "sodium": 38758, "carbs": 0, "fiber": 0, "sugars": 0, "addedSugars": 0, "protein": 0, "vitaminD": 0, "calcium": 24, "iron": 0.3, "potassium": 8 } }
+  ],
+  "usStyle": "standard",
+  "theme": "bistro",
+  "paper": "a4",
+  "lang": "ar"
+}

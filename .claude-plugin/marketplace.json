@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "nutrition-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent a recipe and its ingredients, get a nutrition facts label. Install via /plugin marketplace add isatimur/nutrition-md or npx skills add isatimur/nutrition-md.",
+  "plugins": [
+    {
+      "name": "nutrition-md",
+      "source": "./",
+      "description": "nutrition-md skill: recipe and ingredient values → JSON → validate → theme previews → one print-ready label sheet.",
+      "homepage": "https://isatimur.github.io/nutrition-md/",
+      "license": "MIT",
+      "keywords": ["nutrition-facts", "recipe", "html", "agent-skill"]
+    }
+  ]
+}

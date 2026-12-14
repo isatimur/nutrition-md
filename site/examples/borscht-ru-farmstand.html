@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Борщ с говядиной</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Karla:ital,wght@0,400..800;1,400..600&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e6e2;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * 11.5pt);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);overflow-wrap:anywhere}
+.card-head{flex:none}
+.card-body{flex:1 1 auto;min-height:0;overflow:hidden}
+.card-foot{flex:none}
+.panels{display:grid;gap:2em;align-items:start;justify-content:start;direction:ltr}
+.panels.two{grid-template-columns:22em 1fr}
+.nf-eu tbody th,.nf-eu thead th{white-space:nowrap}
+.nf-tabular .nf-size{justify-content:flex-start}
+.notes{margin-top:2em}
+.notes p+p{margin-top:.7em}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+
+/* The panels: the same in every theme. */
+.nf{background:#fff;color:#000;font-family:"Helvetica Neue",Helvetica,Arial,"Liberation Sans","Noto Sans","Noto Sans Arabic","Noto Sans JP",sans-serif;line-height:1.2;direction:ltr;text-align:left;font-variant-numeric:tabular-nums}
+.nf p,.nf ul{margin:0}
+.nf ul{list-style:none}
+.nf-us{border:.14em solid #000;padding:.4em .6em .5em;max-width:22em}
+.nf-title{font-size:2.3em;font-weight:900;letter-spacing:-.025em;line-height:1}
+.nf-servings{font-size:1em;margin-top:.2em}
+.nf-size{display:flex;justify-content:space-between;gap:.6em;font-size:1em;font-weight:800;padding-bottom:.25em}
+.nf-bar{background:#000}
+.nf-bar-xl{height:.6em}
+.nf-bar-m{height:.3em}
+.nf-per{font-size:.82em;font-weight:800;margin-top:.25em}
+.nf-cal{display:flex;justify-content:space-between;align-items:flex-end;font-weight:900;font-size:2em;line-height:1.05;padding-bottom:.1em}
+.nf-cal b:last-child{font-size:1.45em}
+.nf-dvhead{text-align:right;font-weight:800;font-size:.82em;padding:.2em 0 .1em;border-bottom:.05em solid #000}
+.nf-row{display:flex;justify-content:space-between;gap:.6em;border-top:.05em solid #000;padding:.14em 0;font-size:.95em}
+.nf-rows li:first-child{border-top:0}
+.nf-major{font-weight:800}
+.nf-amt{font-weight:400}
+.nf-d1{padding-inline-start:1.2em}
+.nf-d2{padding-inline-start:2.4em}
+.nf-micro .nf-row{font-weight:400}
+.nf-dv{font-weight:800}
+.nf-foot{font-size:.7em;line-height:1.3;margin-top:.35em}
+.nf-tabular{max-width:none}
+.nf-tab-head{display:grid;grid-template-columns:auto 1fr auto;gap:1.6em;align-items:end;padding-bottom:.35em}
+.nf-tab-head .nf-cal{display:block;font-size:1.5em;text-align:right}
+.nf-tab-head .nf-cal b:last-child{font-size:1.4em}
+.nf-tab-head .nf-per{display:block;font-size:.55em}
+.nf-cols{display:grid;grid-template-columns:1fr 1fr;column-gap:2em}
+.nf-cols4{display:grid;grid-template-columns:repeat(4,1fr);column-gap:1.2em}
+.nf-cols4 .nf-row{border-top:0}
+.nf-linear{max-width:none;padding:.5em .7em;font-size:.95em;line-height:1.35}
+.nf-linear p+p{margin-top:.35em}
+.nf-eu{border:.14em solid #000;padding:.5em .6em .55em}
+.nf-eu .nf-title{font-size:1.7em;margin-bottom:.35em}
+.nf-eu table{width:100%;border-collapse:collapse;font-size:.95em}
+.nf-eu th,.nf-eu td{border:.06em solid #000;padding:.28em .45em;vertical-align:top}
+.nf-eu thead th{font-weight:800;text-align:left;background:#fff}
+.nf-eu thead th+th{text-align:right}
+.nf-eu tbody th{text-align:left;font-weight:800}
+.nf-eu .eu-d1 th{font-weight:400;padding-inline-start:1.6em}
+.nf-eu td{text-align:right;white-space:nowrap}
+.notes .ing,.notes .allergen{line-height:1.45}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .card{box-shadow:none}
+}
+
+.theme-farmstand{color:#3b2614;font-family:"Karla","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;
+  background-color:#d6b585;
+  background-image:radial-gradient(circle at 18% 22%,rgba(255,255,255,.22),transparent 38%),radial-gradient(circle at 82% 78%,rgba(90,52,16,.2),transparent 45%),repeating-linear-gradient(94deg,rgba(90,52,16,.05) 0,rgba(90,52,16,.05) 1px,transparent 1px,transparent 5px);
+  padding:calc(var(--k)*14mm) calc(var(--k)*14mm) calc(var(--k)*9mm)}
+.theme-farmstand .card-head{margin-bottom:calc(var(--k)*8mm);border-bottom:.2em solid #3b2614;padding-bottom:calc(var(--k)*5mm)}
+.theme-farmstand .card-kicker{display:inline-block;font-weight:800;font-size:.8em;letter-spacing:.18em;text-transform:uppercase;color:#b4341f;border:.18em solid #b4341f;border-radius:.3em;padding:.35em .7em .3em;transform:rotate(-2deg);margin-bottom:1.1em;opacity:.92}
+.theme-farmstand .card-title{font-family:"Alfa Slab One","Rockwell",Georgia,"Noto Naskh Arabic",serif;font-weight:400;font-size:2.9em;line-height:1.06;text-transform:uppercase;letter-spacing:.005em}
+.theme-farmstand .card-desc{font-size:1.2em;font-style:italic;line-height:1.35;margin-top:.7em;font-weight:500}
+.theme-farmstand .nf-us,.theme-farmstand .nf-eu{box-shadow:.1em .2em .5em rgba(59,38,20,.35),0 0 0 .3em rgba(255,255,255,.35)}
+.theme-farmstand .notes{font-size:1.05em;font-weight:500}
+.theme-farmstand .notes b{font-weight:800}
+.theme-farmstand .card-foot{margin-top:calc(var(--k)*5mm);padding-top:.8em;border-top:.14em dashed #3b2614;font-size:.8em;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+</style>
+</head>
+<body>
+<article class="card theme-farmstand" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="card-head"><p class="card-kicker"><bdi>Nutrition label · 6 servings · 2130 g</bdi></p><h1 class="card-title" dir="auto">Борщ с говядиной</h1><p class="card-desc" dir="auto">Густой свекольный суп со сметаной. Шесть порций, только европейская таблица.</p></header>
+<div class="card-body">
+<div class="panels"><section class="nf nf-eu" aria-label="Nutrition information, EU format">
+<h2 class="nf-title">Nutrition information</h2>
+<table><thead><tr><th scope="col">Typical values</th><th scope="col">Per 100 g</th><th scope="col">Per portion<br>(355 g)</th></tr></thead><tbody><tr class="eu-d0"><th scope="row">Energy</th><td>233 kJ<br>56 kcal</td><td>828 kJ<br>198 kcal</td></tr><tr class="eu-d0"><th scope="row">Fat</th><td>2.7 g</td><td>9.7 g</td></tr><tr class="eu-d1"><th scope="row">of which saturates</th><td>1.2 g</td><td>4.3 g</td></tr><tr class="eu-d0"><th scope="row">Carbohydrate</th><td>4.6 g</td><td>16 g</td></tr><tr class="eu-d1"><th scope="row">of which sugars</th><td>1.9 g</td><td>6.7 g</td></tr><tr class="eu-d0"><th scope="row">Fibre</th><td>1.0 g</td><td>3.7 g</td></tr><tr class="eu-d0"><th scope="row">Protein</th><td>3.3 g</td><td>12 g</td></tr><tr class="eu-d0"><th scope="row">Salt</th><td>0.06 g</td><td>0.22 g</td></tr></tbody></table>
+<p class="nf-foot">Portion: <bdi>1 тарелка</bdi> (355 g). 6 portions in the recipe.</p>
+</section></div>
+<div class="notes"><p class="ing"><b><bdi>Ingredients:</bdi></b> <bdi>Вода</bdi>, <bdi>Говядина</bdi>, <bdi>Свёкла</bdi>, <bdi>Капуста</bdi>, <bdi>Картофель</bdi>, <bdi>Морковь</bdi>, <bdi>Лук</bdi>, <b><bdi>Сметана</bdi></b>, <bdi>Томатная паста</bdi>.</p><p class="allergen"><b><bdi>Contains:</bdi> <bdi>молоко</bdi>.</b></p></div>
+</div>
+<footer class="card-foot"><bdi>Computed from the values you supplied. Check local rules before commercial use.</bdi></footer>
+</article>
+<script>(function(){function over(b){return b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1;}function fit(){var bad=0;document.querySelectorAll('.card').forEach(function(c){var b=c.querySelector('.card-body');var s=1.3;c.style.setProperty('--scale',String(s));while(b&&over(b)&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>
