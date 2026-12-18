@@ -112,3 +112,11 @@ Tell the user the output path, the theme, the paper, the warnings, and the cauti
 - **A dash shows in the panel.** An ingredient has no value for that nutrient. Ask the user for it.
 - **Servings times serving size does not match the recipe weight.** Check `servings`, `servingSize.grams` or set `totalGrams` for the weight after cooking.
 - **Fonts look plain offline.** Themes load Google Fonts. `--no-webfonts` skips the link.
+
+## Related skills
+
+When the job grows past nutrition-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/nutrition-md.
+
+- `recipe-md`, when the dish also needs a recipe card: `/plugin install recipe-md@artifacts`
+- `label-md`, when the label goes onto jars or packaging: `/plugin install label-md@artifacts`
+- `menu-md`, when the dishes go onto a restaurant menu: `/plugin install menu-md@artifacts`
